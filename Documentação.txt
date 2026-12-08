@@ -1,0 +1,10 @@
+Projeto: Sistema de Gerenciamento de Tarefas
+
+Funcionalidades:
+- Adicionar tarefas.
+- Listar tarefas cadastradas.
+
+Tecnologias:
+- Python
+- Git
+- GitHub
